@@ -151,6 +151,10 @@ GIT
       w3c_rspec_validators (~> 0.3.0)
       webmock (~> 3.18)
       wisper-rspec (~> 1.0)
+    decidim-elections (0.31.7)
+      decidim-admin (= 0.31.7)
+      decidim-core (= 0.31.7)
+      decidim-forms (= 0.31.7)
     decidim-forms (0.31.7)
       decidim-core (= 0.31.7)
     decidim-generators (0.31.7)
@@ -1189,6 +1193,7 @@ DEPENDENCIES
   decidim-cleaner!
   decidim-decidim_awesome (= 0.14.5)
   decidim-dev!
+  decidim-elections!
   decidim-goteborg!
   decidim-goteborg_login!
   decidim-initiatives!

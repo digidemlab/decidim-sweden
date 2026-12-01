@@ -1,4 +1,6 @@
 **/.git
+**/node_modules
 log/*
-node_modules
 app/views/static/api/docs
+public/*
+tmp/*

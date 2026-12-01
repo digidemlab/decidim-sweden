@@ -44,7 +44,7 @@ COPY . .
 RUN bundle install
 RUN yarn install
 RUN bin/rails runner "Decidim::Assets::Tailwind.write_runtime_configuration"
-RUN bundle exec rake assets:precompile
+RUN bin/rails assets:precompile
 
 RUN chmod -R 777 .
 
